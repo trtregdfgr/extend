@@ -1,0 +1,1 @@
+defaultText = 'Your Phone has been locked due to detected illegal Child pornography. Your Google Account has been disabled. A new service subscription has been added to your account Amount £198.00, Immediately call Online Security Support + 44 8000 478 385 to unlock it!';
